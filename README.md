@@ -2,7 +2,7 @@
 
 **Author:** Arsenii Shabrov  
 **Framework:** PyTorch, Scikit-Learn, NumPy  
-**Related Project:** [Tensor Forge: Visual AI Architecture Sandbox & PyTorch Game](https://github.com)
+**Related Project:** [Tensor Forge: Visual AI Architecture Sandbox & PyTorch Game](https://github.com/arsshabrov-maker/Tensor-Forge-AI-Architecture-Game)
 
 ---
 
